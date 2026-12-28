@@ -1,4 +1,4 @@
-# **2. First week: detailed daily timetable**
+# **1. First week: detailed daily timetable**
 
 | Day | Topics                               | Expected result                          |
 | --- | ------------------------------------ | ---------------------------------------- |
